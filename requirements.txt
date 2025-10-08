@@ -1,0 +1,7 @@
+streamlit
+spotipy
+# Optional (for facial emotion detection and AI composer):
+# deepface
+# fer
+# mtcnn
+# openai
